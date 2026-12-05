@@ -1,0 +1,25 @@
+name: flutter_ui_mockups
+description: "Учебное Flutter-приложение с коллекцией UI-макетов: 2 простых и 2 сложных экрана."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.12.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/meditation_person.png
+    - assets/dock_person.png
+    - assets/course_abstract.png
